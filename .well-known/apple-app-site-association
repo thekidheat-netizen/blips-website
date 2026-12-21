@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["TMN86GQ55H.com.blipss.app"],
+        "components": [
+          { "/": "/b/*", "comment": "A shared blip opens in the app (needs an app build with this domain switched on)" }
+        ]
+      }
+    ]
+  }
+}
